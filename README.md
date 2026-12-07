@@ -4,6 +4,7 @@
 
 - A Snowflake account (trial or existing)
   - Region: **AWS US East (N. Virginia)** or **AWS Europe (Frankfurt)** — required for Cortex Analyst
+  - https://signup.snowflake.com/?trial=student&cloud=aws&region=us-west-2&utm_source=handsonessentials&utm_campaign=uni-dww
 - Access to Snowsight (web UI)
 
 ---
